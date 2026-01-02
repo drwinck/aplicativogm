@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bar do Rick</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <span class="logo">Bar do Rick</span>
+        <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">
+          Menu
+        </button>
+        <div id="nav-links" class="nav__links">
+          <a href="#cardapio">Cardápio</a>
+          <a href="#experiencias">Experiências</a>
+          <a href="#eventos">Eventos</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </nav>
+
+      <div class="hero__content">
+        <p class="eyebrow">Multiverso • Música • Drinks autorais</p>
+        <h1>O bar mais divertido da galáxia agora em sua realidade.</h1>
+        <p>
+          Entre para o Bar do Rick e aproveite coquetéis interdimensionais, música ao vivo e
+          experiências exclusivas todas as noites.
+        </p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#reservas">Reservar mesa</a>
+          <a class="button button--ghost" href="#cardapio">Ver cardápio</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="cardapio" class="section">
+        <div class="section__header">
+          <h2>Cardápio intergaláctico</h2>
+          <p>Seleção de drinks autorais e petiscos para todos os universos.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>Portal Negroni</h3>
+            <p>Gin, vermute rosso e bitter com infusão de limão sideral.</p>
+            <span>R$ 34</span>
+          </article>
+          <article class="card">
+            <h3>Pickle Rick Tonic</h3>
+            <p>Gin artesanal, tônica cítrica e pepino crocante do laboratório.</p>
+            <span>R$ 32</span>
+          </article>
+          <article class="card">
+            <h3>Morty Mule</h3>
+            <p>Vodka, ginger beer e limão siciliano com espuma de gengibre.</p>
+            <span>R$ 29</span>
+          </article>
+          <article class="card">
+            <h3>Nebula Nachos</h3>
+            <p>Tortillas crocantes com cheddar espacial e guacamole.</p>
+            <span>R$ 28</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="experiencias" class="section section--dark">
+        <div class="section__header">
+          <h2>Experiências únicas</h2>
+          <p>Salas imersivas para curtir com a galera em todas as dimensões.</p>
+        </div>
+        <div class="grid grid--wide">
+          <article class="highlight">
+            <h3>Laboratório do Rick</h3>
+            <p>
+              Drinks científicos com vapor e apresentações ao vivo do nosso bartender maluco.
+            </p>
+          </article>
+          <article class="highlight">
+            <h3>Deck Interdimensional</h3>
+            <p>Área ao ar livre com DJs e vista para o portal aberto da semana.</p>
+          </article>
+          <article class="highlight">
+            <h3>Arcade da Beth</h3>
+            <p>Fliperamas retrô, sinuca e jogos co-op para fechar a noite.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="eventos" class="section">
+        <div class="section__header">
+          <h2>Agenda da semana</h2>
+          <p>Programação com música ao vivo, quizzes e noites temáticas.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline__item">
+            <h4>Quarta • Jazz cósmico</h4>
+            <p>Trio de jazz ao vivo e promoções de negroni até 21h.</p>
+          </div>
+          <div class="timeline__item">
+            <h4>Sexta • Festa do portal</h4>
+            <p>DJ set interativo com efeitos de luzes e brindes surpresa.</p>
+          </div>
+          <div class="timeline__item">
+            <h4>Sábado • Quiz Nerd</h4>
+            <p>Desafie seu conhecimento geek valendo vouchers especiais.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="reservas" class="section section--accent">
+        <div class="section__header">
+          <h2>Reserve sua mesa</h2>
+          <p>Garanta seu lugar antes do portal fechar.</p>
+        </div>
+        <form class="form">
+          <label>
+            Nome
+            <input type="text" name="nome" placeholder="Seu nome" required />
+          </label>
+          <label>
+            E-mail
+            <input type="email" name="email" placeholder="voce@email.com" required />
+          </label>
+          <label>
+            Data
+            <input type="date" name="data" required />
+          </label>
+          <label>
+            Pessoas
+            <select name="pessoas">
+              <option>2 pessoas</option>
+              <option>4 pessoas</option>
+              <option>6 pessoas</option>
+              <option>8 pessoas</option>
+            </select>
+          </label>
+          <button class="button button--dark" type="submit">Solicitar reserva</button>
+        </form>
+      </section>
+    </main>
+
+    <footer id="contato" class="footer">
+      <div>
+        <h3>Bar do Rick</h3>
+        <p>Av. Interdimensional, 42 • São Paulo</p>
+        <p>Aberto todos os dias • 18h - 02h</p>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <p>WhatsApp: (11) 99999-4242</p>
+        <p>Email: contato@bardorick.com</p>
+      </div>
+      <div>
+        <h4>Redes sociais</h4>
+        <p>@bardorickoficial</p>
+      </div>
+    </footer>
+  </body>
+</html>
